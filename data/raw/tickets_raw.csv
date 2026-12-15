@@ -1,0 +1,51 @@
+ticket_id,created_at,closed_at,priority,category,status,assignee_group,reopened
+TKT00001,2025-01-01T09:00:00,2025-01-01T12:00:00,Critical,Network,Closed,Network Team,0
+TKT00002,2025-01-02T10:30:00,,High,Hardware,Open,Service Desk,0
+TKT00003,2025-01-03T11:15:00,2025-01-04T15:15:00,Medium,Software,Resolved,Applications,1
+TKT00004,2025-01-04T08:00:00,2025-01-06T08:00:00,Low,Access,Closed,Service Desk,0
+TKT00005,2025-01-05T14:00:00,,Medium,Email,In Progress,End User Computing,0
+TKT00006,2025-01-06T09:00:00,2025-01-06T18:00:00, high ,Network,Closed,Network Team,0
+TKT00007,2025-01-07T09:30:00,2025-01-07T11:30:00,Critical,Hardware,Closed,Service Desk,0
+TKT00008,2025-01-08T10:00:00,,Low,Software,Open,Applications,0
+TKT00009,2025-01-09T12:00:00,2025-01-10T12:00:00,High,Email,Resolved,Service Desk,1
+TKT00010,2025-01-10T13:00:00,2025-01-10T15:00:00,Medium,Access,Closed,End User Computing,0
+TKT00011,2025-01-11T09:00:00,,Low,Network,Open,Network Team,0
+TKT00012,2025-01-12T10:00:00,2025-01-12T16:00:00,High,Hardware,Closed,Service Desk,0
+TKT00013,2025-01-13T11:00:00,2025-01-14T11:00:00,Medium,network,Resolved,Applications,1
+TKT00014,2025-01-14T08:30:00,,Critical,Email,In Progress,Service Desk,0
+TKT00015,2025-01-15T15:00:00,2025-01-16T18:00:00,Low,Software,Closed,Applications,0
+TKT00016,2025-01-16T09:00:00,2025-01-16T10:00:00,Critical,Access,Closed,Service Desk,0
+TKT00017,2025-01-17T10:15:00,,Medium,Hardware,Open,Network Team,0
+TKT00018,2025-01-18T12:00:00,2025-01-19T12:00:00,High,Network,Resolved,Network Team,1
+TKT00019,2025-01-19T09:00:00,2025-01-20T09:00:00,Medium,Email,Closed,Service Desk,0
+TKT00020,2025-01-20T10:00:00,,Low,Access,Open,Applications,0
+TKT00021,2025-01-21T08:00:00,not-a-date,High,Software,Closed,Applications,0
+TKT00022,,2025-01-22T12:00:00,Medium,Network,Closed,Network Team,0
+TKT00023,2025-01-23T10:00:00,,Urgent,Hardware,Open,Service Desk,0
+TKT00024,2025-01-24T11:00:00,2025-01-24T14:00:00,Medium,Email,Closed,,0
+TKT00025,2025-01-25T09:00:00,2025-01-25T10:00:00,Critical,Access,Closed,Service Desk,3
+TKT00025,2025-01-26T09:00:00,2025-01-26T10:00:00,Low,Hardware,Closed,Service Desk,0
+TKT00027,2025-01-27T09:00:00,,Medium,Software,Open,Applications,0
+TKT00028,2025-01-28T09:00:00,2025-01-29T09:00:00,High,Network,Resolved,Network Team,0
+TKT00029,2025-01-29T09:00:00,2025-01-30T09:00:00,Low,Email,Closed,Service Desk,0
+TKT00030,2025-01-30T09:00:00,,Medium,Access,In Progress,Applications,0
+TKT00031,2025-01-31T09:00:00,2025-02-01T09:00:00,High,Hardware,Resolved,Service Desk,0
+TKT00032,2025-02-01T09:00:00,,Low,Software,Open,Applications,0
+TKT00033,2025-02-02T09:00:00,2025-02-02T11:00:00,Critical,Network,Closed,Network Team,0
+TKT00034,2025-02-03T09:00:00,2025-02-04T09:00:00,Medium,Email,Closed,Service Desk,0
+TKT00035,2025-02-04T09:00:00,,Low,Access,Open,Applications,0
+TKT00036,2025-02-05T09:00:00,2025-02-06T09:00:00,High,Software,Resolved,Applications,1
+TKT00037,2025-02-06T09:00:00,,Medium,Hardware,Open,Service Desk,0
+TKT00038,2025-02-07T09:00:00,2025-02-07T18:00:00,High,Network,Closed,Network Team,0
+TKT00039,2025-02-08T09:00:00,,Low,Email,Open,Service Desk,0
+TKT00040,2025-02-09T09:00:00,2025-02-10T09:00:00,Medium,Access,Resolved,Applications,0
+TKT00041,2025-02-10T09:00:00,2025-02-10T12:00:00,Critical,Hardware,Closed,Service Desk,0
+TKT00042,2025-02-11T09:00:00,,Medium,Software,In Progress,Applications,0
+TKT00043,2025-02-12T09:00:00,2025-02-13T09:00:00,Low,Network,Closed,Network Team,0
+TKT00044,2025-02-13T09:00:00,,High,Email,Open,Service Desk,0
+TKT00045,2025-02-14T09:00:00,2025-02-15T09:00:00,Medium,Access,Resolved,Applications,0
+TKT00046,2025-02-15T09:00:00,,Low,Hardware,Open,Service Desk,0
+TKT00047,2025-02-16T09:00:00,2025-02-16T15:00:00,High,Software,Closed,Applications,1
+TKT00048,2025-02-17T09:00:00,,Medium,Network,Open,Network Team,0
+TKT00049,2025-02-18T09:00:00,2025-02-19T09:00:00,Low,Email,Closed,Service Desk,0
+TKT00050,2025-02-19T09:00:00,,Medium,Access,Open,Applications,0
